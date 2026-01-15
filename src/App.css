@@ -283,7 +283,7 @@
   grid-template-columns: 1fr;
 }
 
-/* Inline link style (matches theme) */
+
 .inline-link {
   color: var(--accent);
   font-weight: 700;

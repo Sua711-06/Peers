@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import '../auth.css'
 
+// CreateAccount component for user registration
 function CreateAccount() {
   const [formData, setFormData] = useState({
     username: '',
